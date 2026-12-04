@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AgriConnect PNG – Cash Crop CRM</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌴%3C/text%3E%3C/svg%3E">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#05070d;--card:#0d1424;--tx:#e8f0ff;--mu:#8ea2c4;--ln:#1b2a47;--g:#2f7bff;--am:#38bdf8;--rd:#ef4444;--pu:#8b5cf6;--bl:#3b82f6;--side:#02050b;--in:#0a1020;color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#05070d;--card:#0d1424;--tx:#e8f0ff;--mu:#8ea2c4;--ln:#1b2a47;--side:#02050b;--in:#0a1020;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#05070d;--card:#0d1424;--tx:#e8f0ff;--mu:#8ea2c4;--ln:#1b2a47;--side:#02050b;--in:#0a1020;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Trebuchet MS","Segoe UI",system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:Georgia,"Palatino Linotype",serif;margin:0;font-weight:700}
+.app{display:grid;grid-template-columns:232px 1fr;min-height:100vh}
+.side{background:linear-gradient(180deg,rgba(2,5,11,.5),rgba(11,42,102,.4));border-right:1px solid rgba(45,225,215,.18);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);color:#e8f6ec;padding:20px 14px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:6px}
+.brand{display:flex;gap:10px;align-items:center;padding:4px 8px 18px}
+.brand b{font:700 19px Georgia,serif;line-height:1.1}.brand small{display:block;opacity:.7;font-size:11px}
+.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#2f7bff,#1d4ed8);display:grid;place-items:center;font-size:22px}
+.nb{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;color:#cfe0ff}
+.nb:hover{background:rgba(255,255,255,.1)}.nb.on{background:#2f7bff;color:#fff;font-weight:700}
+.nb:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.sfoot{margin-top:auto;font-size:12px;opacity:.75;padding:8px}
+.main{padding:22px 26px 60px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.top h1{font-size:28px}.top p{margin:2px 0 0;color:var(--mu)}
+.me{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--ln);padding:6px 10px;border-radius:12px}
+select,input,textarea{font:inherit;color:var(--tx);background:var(--in);border:1px solid var(--ln);border-radius:9px;padding:8px 10px;width:100%}
+.me select{width:auto;border:0;background:transparent;font-weight:700}
+.grid{display:grid;gap:14px}.k5{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.c2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:16px;min-width:0}
+.card h3{font-size:17px;margin-bottom:10px}
+.kpi{position:relative;overflow:hidden;color:#fff;border:0;padding:16px}
+.kpi b{display:block;font:700 28px Georgia,serif}.kpi span{opacity:.92;font-size:13px}.kpi i{position:absolute;right:10px;top:6px;font-size:34px;opacity:.28;font-style:normal}
+.btn{cursor:pointer;border:0;border-radius:10px;padding:9px 14px;font:700 14px inherit;background:var(--g);color:#fff}
+.btn.sec{background:transparent;color:var(--tx);border:1px solid var(--ln)}.btn.dg{background:var(--rd)}.btn.sm{padding:5px 10px;font-size:12px}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.chip{display:inline-flex;gap:5px;align-items:center;font-size:12px;padding:3px 9px;border-radius:99px;background:var(--in);border:1px solid var(--ln)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;align-items:center}
+.crumbs button{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--ln);padding:5px 12px;border-radius:99px;font-size:13px}
+.crumbs button:last-child{background:var(--g);color:#fff;border-color:var(--g)}
+.node{cursor:pointer;transition:transform .15s,box-shadow .15s;border-left:6px solid var(--g)}
+.node:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(15,59,40,.15)}
+.node h3{font-size:18px}.node .m{color:var(--mu);font-size:13px;margin-top:4px;display:flex;gap:10px;flex-wrap:wrap}
+.rec{display:grid;grid-template-columns:96px 1fr;gap:12px}
+.ph{width:96px;height:96px;border-radius:12px;object-fit:cover;background:linear-gradient(135deg,#1e3a8a,#2f7bff);display:grid;place-items:center;font-size:34px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}.tbl th,.tbl td{padding:9px 8px;border-bottom:1px solid var(--ln);text-align:left}.tbl th{color:var(--mu);font-weight:600}
+.scroll{overflow-x:auto}
+.bar{height:10px;border-radius:9px;background:var(--ln);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.ov{position:fixed;inset:0;background:rgba(5,20,12,.6);display:none;place-items:center;padding:16px;z-index:50}
+.ov.on{display:grid}.md{background:var(--card);border-radius:18px;padding:20px;width:min(560px,100%);max-height:90vh;overflow:auto}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{font-size:12px;color:var(--mu);display:block;margin:8px 0 3px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0b2a66;color:#fff;padding:10px 18px;border-radius:12px;z-index:60;display:none}
+.role{font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;color:#fff}
+.empty{text-align:center;color:var(--mu);padding:26px}
+.drop{display:block;text-align:center;border:2px dashed var(--g);border-radius:16px;padding:30px 16px;cursor:pointer;background:var(--in)}.drop:hover{background:var(--card)}.drop b{display:block;font:700 18px Georgia,serif;margin:4px 0}.drop small{color:var(--mu)}
+.imp td input{padding:5px 6px;min-width:84px;font-size:13px}.imp td input[type=number]{min-width:64px}.imp td input[type=checkbox]{min-width:0;width:auto}.imp .bad{border-color:var(--rd);background:#e5484d22}
+.tap{cursor:pointer;transition:transform .15s,box-shadow .15s}.tap:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.25)}.tapr{cursor:pointer}.tapr:hover{background:var(--in)}
+.md.wide{width:min(1000px,100%)}.gb{display:flex;height:12px;border-radius:8px;overflow:hidden;background:var(--ln);min-width:120px}.gb i{display:block;height:100%}
+.bgfx{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.bgfx div{position:absolute}
+.bgfx .g1{inset:-60px;background-image:linear-gradient(rgba(134,239,172,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(134,239,172,.16) 1px,transparent 1px);background-size:56px 56px;animation:gm1 12s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 85%);mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 85%)}
+.bgfx .g2{inset:-180px;background-image:linear-gradient(rgba(248,113,113,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(248,113,113,.2) 1px,transparent 1px);background-size:168px 168px;animation:gm2 20s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 60%,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse at 50% 60%,#000 20%,transparent 80%)}
+.bgfx i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.3}
+.bgfx .b1{width:440px;height:440px;background:#86efac;left:-100px;top:8%;animation:f1 18s ease-in-out infinite alternate}
+.bgfx .b2{width:400px;height:400px;background:#ef4444;right:-80px;bottom:0;animation:f2 23s ease-in-out infinite alternate}
+@keyframes gm1{to{transform:translate(56px,56px)}}@keyframes gm2{to{transform:translate(-168px,168px)}}
+@keyframes f1{to{transform:translate(55vw,35vh) scale(1.25)}}@keyframes f2{to{transform:translate(-50vw,-30vh) scale(1.15)}}
+@media(prefers-reduced-motion:reduce){.bgfx *{animation:none!important}}
+.app,#login{position:relative;z-index:1}
+.bgfx canvas{position:absolute;inset:0;width:100%;height:100%}
+.card{background:rgba(13,20,36,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.pulse{animation:pl 1.6s infinite}@keyframes pl{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+#login{display:none;min-height:100vh;place-items:center;padding:20px;background:linear-gradient(135deg,rgba(0,0,0,.6),rgba(11,42,102,.5) 55%,rgba(47,123,255,.3))}
+.lc{background:var(--card);border-radius:22px;padding:28px;width:min(460px,100%);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.err{background:#e5484d22;border:1px solid var(--rd);padding:9px 12px;border-radius:10px;margin-top:10px;font-size:13px}
+.msgbox{background:var(--in);border:1px dashed var(--g);border-radius:12px;padding:12px;font-size:13px;margin:10px 0}
+.warn{background:#38bdf82b;border:1px solid var(--am);border-radius:10px;padding:9px 12px;font-size:12.5px;margin:10px 0}
+@media(max-width:820px){.app{display:block}.side{position:static;height:auto;flex-direction:row;overflow-x:auto;padding:10px}.brand,.sfoot{display:none}.nb{white-space:nowrap}.main{padding:16px 14px 50px}.f2{grid-template-columns:1fr}}
+</style></head>
+<body>
+<div class="bgfx" aria-hidden="true"><canvas id="bgc"></canvas></div>
+<div id="login"></div>
+<div class="app" style="display:none">
+<nav class="side" aria-label="Main">
+ <div class="brand"><div class="logo">🌴</div><div><b>AgriConnect</b><small>Cash Crop CRM · PNG</small></div></div>
+ <button class="nb" data-v="dash">📊 Dashboard</button>
+ <button class="nb" data-v="browse">🗺️ Province Portal</button>
+ <button class="nb" data-v="import">📄 Paper Import</button>
+ <button class="nb" data-v="perf">⚡ System Performance</button>
+ <button class="nb" data-v="admin">🛡️ Admin &amp; Roles</button>
+ <div class="sfoot">Province → LLG → Clan → Family → Farmer</div>
+</nav>
+<main class="main"><div class="top"><div><h1 id="ttl"></h1><p id="sub"></p></div>
+<div class="me"><button class="chip" id="cs" onclick="syncNow()" style="cursor:pointer"></button><span id="who"></span><button class="btn sm sec" onclick="pwForm()" title="Change password" aria-label="Change password">🔑</button> <button class="btn sm sec" onclick="signOut()">Sign out</button></div></div><div id="v"></div></main>
+</div>
+<div class="ov" id="dt"><div class="md wide" id="dtm"></div></div><div class="ov" id="ov"><div class="md" id="md"></div></div><div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+<script>
+const KEY='agri-crm-v1',CK=['llgs','clans','families','farmers'],LV=['Province','LLG','Clan','Family','Farmer'];
+const K=[['sap','Saplings','#7dd3fc'],['mat','Matured trees','#2563eb'],['harv','To be harvested','#f2a93b'],['lost','Trees lost','#e5484d'],['other','Other','#8b5cf6']];
+const ROLES={'Super Admin':{c:'#1d4ed8',s:1,r:1,u:1,x:1},'Province Admin':{c:'#3b82c4',s:1,r:1},'LLG Officer':{c:'#7c3aed',s:1,r:1},'Field Officer':{c:'#0891b2',r:1},'Viewer':{c:'#7a8a80'}};
+const CROPS=['Cocoa','Coffee','Oil Palm','Coconut','Vanilla','Rubber'];
+let D,view='dash',path=[],pend=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const N=n=>(+n||0).toLocaleString();const uid=p=>crypto.randomUUID();
+function seed(){let s=11;const rnd=()=>(s=s*16807%2147483647)/2147483647,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),pk=a=>a[ri(0,a.length-1)];
+ const P={'Morobe':['Wampar Rural','Markham Rural'],'East New Britain':['Gazelle Rural','Kokopo Rural'],'Central':['Hiri Rural','Koiari Rural'],'Oro':['Popondetta Urban','Sohe Rural'],'Western Highlands':['Dei Rural','Mt Hagen Rural']};
+ const cl=['Ranu','Kopi','Mara','Sihi','Gari','Vula'],fa=['Tauvasa','Kila','Waim','Toka','Namaliu','Kaupa'],fn=['Joseph','Mary','Peter','Agnes','Samuel','Ruth','Paul','Grace'];
+ const provinces=Object.entries(P).map(([n,ls])=>({id:uid('p'),name:n,llgs:ls.map(l=>({id:uid('l'),name:l,clans:[0,1].map(i=>({id:uid('c'),name:pk(cl)+' Clan',families:[0,1].map(j=>{const f=pk(fa);return{id:uid('f'),name:f+' Family',farmers:[0,1].map(()=>({id:uid('m'),name:pk(fn)+' '+f,phone:'7'+ri(1e6,9e6),records:Array.from({length:ri(1,2)},()=>({id:uid('r'),crop:pk(CROPS),sap:ri(20,400),mat:ri(30,300),harv:ri(10,150),lost:ri(0,60),other:ri(0,25),img:'',note:'',date:new Date(Date.now()-ri(0,170)*864e5).toISOString().slice(0,10)}))}))}})}))}))}));
+ return{provinces,me:'u1',log:[],users:[{id:'u1',name:'Dr. Kila Waim',role:'Super Admin',scope:'National',on:1},{id:'u2',name:'Mary Toka',role:'Province Admin',scope:'Morobe',on:1},{id:'u3',name:'Peter Namaliu',role:'LLG Officer',scope:'Gazelle Rural',on:1},{id:'u4',name:'Agnes Kaupa',role:'Field Officer',scope:'Central',on:1},{id:'u5',name:'Joe Ranu',role:'Viewer',scope:'National',on:1}]}}
+function load(){}
+const me=()=>D.users.find(u=>u.id===SID)||D.users[0],can=k=>!!ROLES[me().role][k];
+function act(m){D.log.unshift({t:new Date().toISOString(),u:me().name,m});D.log=D.log.slice(0,25);if(SID)sb.from('activity_log').insert({user_name:me().name,message:m}).then(()=>{});save()}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+function recsOf(n,l){return l==4?n.records:(n[CK[l]]||[]).flatMap(c=>recsOf(c,l+1))}
+function fCount(n,l){return l==4?1:(n[CK[l]]||[]).reduce((s,c)=>s+fCount(c,l+1),0)}
+function sum(rs){const o={sap:0,mat:0,harv:0,lost:0,other:0};rs.forEach(r=>K.forEach(k=>o[k[0]]+=+r[k[0]]||0));o.all=o.sap+o.mat+o.harv+o.other;return o}
+function flat(){const a=[];D.provinces.forEach(p=>p.llgs.forEach(l=>l.clans.forEach(c=>c.families.forEach(f=>f.farmers.forEach(m=>m.records.forEach(r=>a.push({p,l,c,f,m,r})))))));return a}
+function nodeAt(pa){let n=null,l=D.provinces;pa.forEach((id,i)=>{n=l.find(x=>x.id==id);l=n?n[CK[i]]||[]:[]});return n}
+/* ---------- charts ---------- */
+function stack(rows){const mx=Math.max(1,...rows.map(r=>r.v.sap+r.v.mat+r.v.harv+r.v.lost+r.v.other)),H=rows.length*34+8;
+ return `<svg viewBox="0 0 560 ${H}" width="100%" role="img" aria-label="Trees by status per crop">`+rows.map((r,i)=>{let x=96;const y=i*34+6;
+ return `<text x="0" y="${y+16}" font-size="13" fill="currentColor" style="cursor:pointer" onclick="det('crop','${esc(r.l)}')">${esc(r.l)}</text>`+K.map(k=>{const w=r.v[k[0]]/mx*450;const s=`<rect x="${x}" y="${y}" width="${w}" height="22" rx="4" fill="${k[2]}" style="cursor:pointer" onclick="det('crop','${esc(r.l)}','${k[0]}')"><title>${k[1]}: ${N(r.v[k[0]])}</title></rect>`;x+=w;return s}).join('')}).join('')+'</svg>'}
+function donut(v){const t=K.reduce((s,k)=>s+v[k[0]],0)||1;let off=0;const R=62,C=2*Math.PI*R;
+ return `<svg viewBox="0 0 160 160" width="170" role="img" aria-label="Status share"><g transform="rotate(-90 80 80)">`+K.map(k=>{const f=v[k[0]]/t*C,s=`<circle cx="80" cy="80" r="${R}" fill="none" stroke="${k[2]}" stroke-width="24" stroke-dasharray="${f} ${C-f}" stroke-dashoffset="${-off}" style="cursor:pointer" onclick="det('metric','${k[0]}')"><title>${k[1]}</title></circle>`;off+=f;return s}).join('')+`</g><text x="80" y="78" text-anchor="middle" font-size="20" font-weight="700" fill="currentColor" font-family="Georgia">${N(t)}</text><text x="80" y="96" text-anchor="middle" font-size="10" fill="currentColor" opacity=".7">trees</text></svg>`}
+function cols(items){const mx=Math.max(1,...items.map(i=>i.v));const w=560/items.length;
+ return `<svg viewBox="0 0 560 200" width="100%" role="img" aria-label="Trees per province"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>`+items.map((it,i)=>{const h=it.v/mx*140;return `<rect x="${i*w+w*.18}" y="${160-h}" width="${w*.64}" height="${h}" rx="8" fill="url(#gg)" style="cursor:pointer" onclick="det('prov','${it.id}')"><title>${esc(it.l)}: ${N(it.v)}</title></rect><text x="${i*w+w/2}" y="${153-h}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${N(it.v)}</text><text x="${i*w+w/2}" y="182" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">${esc(it.l.length>12?it.l.slice(0,11)+'…':it.l)}</text>`}).join('')+'</svg>'}
+function area(items){const mx=Math.max(1,...items.map(i=>i.v)),w=520/Math.max(1,items.length-1);const pts=items.map((it,i)=>[20+i*w,150-it.v/mx*120]);
+ const d=pts.map((p,i)=>(i?'L':'M')+p[0]+' '+p[1]).join(' ');
+ return `<svg viewBox="0 0 560 190" width="100%" role="img" aria-label="Trees recorded per month"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b82c4" stop-opacity=".45"/><stop offset="1" stop-color="#3b82c4" stop-opacity="0"/></linearGradient></defs><path d="${d} L${pts.at(-1)[0]} 150 L20 150Z" fill="url(#ag)"/><path d="${d}" fill="none" stroke="#3b82c4" stroke-width="3" stroke-linejoin="round"/>`+pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#3b82c4" style="cursor:pointer" onclick="det('month','${items[i].k}')"><title>${N(items[i].v)}</title></circle><text x="${p[0]}" y="172" text-anchor="middle" font-size="11" fill="currentColor" opacity=".75">${items[i].l}</text>`).join('')+'</svg>'}
+const legend=()=>'<div class="tags">'+K.map(k=>`<span class="chip"><i class="dot" style="background:${k[2]}"></i>${k[1]}</span>`).join('')+'</div>';
+const tags=v=>'<div class="tags">'+K.map(k=>`<span class="chip"><i class="dot" style="background:${k[2]}"></i>${k[1].split(' ')[0]} <b>${N(v[k[0]])}</b></span>`).join('')+'</div>';
+/* ---------- views ---------- */
+function dash(){const all=flat(),rs=all.map(e=>e.r),t=sum(rs),farmers=D.provinces.reduce((s,p)=>s+fCount(p,0),0);
+ const crops=CROPS.map(c=>({l:c,v:sum(rs.filter(r=>r.crop==c))})).filter(c=>c.v.all+c.v.lost>0);
+ const prov=D.provinces.map(p=>({l:p.name,id:p.id,v:sum(recsOf(p,0)).all}));
+ const mths=[];for(let i=5;i>=0;i--){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-i);const k=d.toISOString().slice(0,7);mths.push({l:d.toLocaleString('en',{month:'short'}),k:k,v:sum(rs.filter(r=>(r.date||'').slice(0,7)==k)).all})}
+ const kp=[['Farmers',farmers,'👨‍🌾','#1d4ed8,#3b82f6'],['Total trees',t.all,'🌴','#0b1f4d,#1e40af'],['Saplings',t.sap,'🌱','#0284c7,#38bdf8'],['Matured',t.mat,'🌳','#1e3a8a,#2563eb'],['To harvest',t.harv,'🧺','#e0891a,#f6c35c'],['Trees lost',t.lost,'🥀','#c93a3f,#f07b7e']];
+ const rec=all.sort((a,b)=>b.r.date.localeCompare(a.r.date)).slice(0,5);
+ return liveBar()+`<div class="grid k5">${kp.map(k=>`<div class="card kpi tap" role="button" tabindex="0" onclick="det(${KD[k[0]]})" onkeydown="if(event.key=='Enter')det(${KD[k[0]]})" style="background:linear-gradient(135deg,${k[3].split(',')[0]},${k[3].split(',')[1]})"><i>${k[2]}</i><b>${N(k[1])}</b><span>${k[0]}</span></div>`).join('')}</div>
+ <div class="grid c2" style="margin-top:14px"><div class="card"><h3>Trees by status for each cash crop</h3>${legend()}<div class="scroll">${stack(crops)}</div></div>
+ <div class="card"><h3>Overall tree status</h3><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">${donut(t)}<div style="flex:1;min-width:150px">${K.map(k=>`<div class="tap" role="button" tabindex="0" onclick="det('metric','${k[0]}')" onkeydown="if(event.key=='Enter')det('metric','${k[0]}')" style="margin:6px 0;font-size:13px"><i class="dot" style="background:${k[2]}"></i> ${k[1]} <b style="float:right">${N(t[k[0]])}</b></div>`).join('')}</div></div></div>
+ <div class="card"><h3>Trees per province</h3>${cols(prov)}</div>
+ <div class="card"><h3>Trees recorded, last 6 months</h3>${area(mths)}</div></div>
+ <div class="card" style="margin-top:14px"><h3>Latest field records</h3><div class="scroll"><table class="tbl"><tr><th>Farmer</th><th>Crop</th><th>Location</th><th>Trees</th><th>Date</th></tr>${rec.map(e=>`<tr class="tapr" onclick="det('farmer','${e.m.id}')"><td>${esc(e.m.name)}</td><td>${esc(e.r.crop)}</td><td>${esc(e.p.name)} › ${esc(e.l.name)}</td><td>${N(sum([e.r]).all)}</td><td>${e.r.date}</td></tr>`).join('')}</table></div></div>`}
+function browse(){const d=path.length,node=d?nodeAt(path):null;
+ const names=path.map((_,i)=>nodeAt(path.slice(0,i+1)).name);
+ let h=`<div class="crumbs"><button onclick="crumb(0)">🌏 All provinces</button>${names.map((n,i)=>`<button onclick="crumb(${i+1})">${LV[i]}: ${esc(n)}</button>`).join('')}</div>`;
+ if(d==5)return h+farmerView(node);
+ const list=d?node[CK[d-1]]:D.provinces,cols=['#2f7bff','#38bdf8','#6366f1','#8b5cf6','#0ea5e9'];
+ h+=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;flex-wrap:wrap"><h2>${LV[d]}s${d?' in '+esc(names.at(-1)):''}</h2><button class="btn" ${can('s')?'':'disabled title="Your role cannot add records here"'} onclick="addNode()">+ Add ${LV[d]}</button></div>`;
+ if(!list.length)return h+`<div class="card empty">No ${LV[d].toLowerCase()}s yet. Use “Add ${LV[d]}” to create the first one.</div>`;
+ return h+`<div class="grid c2">`+list.map((x,i)=>{const t=sum(recsOf(x,d)),sub=d<4?x[CK[d]]?.length:0;
+ return `<div class="card node" style="border-left-color:${cols[d]}" tabindex="0" onclick="drill('${x.id}')" onkeydown="if(event.key=='Enter')drill('${x.id}')"><div style="display:flex;justify-content:space-between"><h3>${esc(x.name)}</h3>${can('s')?`<span style="white-space:nowrap"><button class="btn sm sec" onclick="event.stopPropagation();renameNode('${x.id}')" aria-label="Edit">✏️</button> <button class="btn sm sec" onclick="event.stopPropagation();delNode('${x.id}')" aria-label="Delete">🗑</button></span>`:''}</div>
+ <div class="m">${d<4?`<span>${sub} ${LV[d+1]}${sub==1?'':'s'}</span>`:`<span>📞 ${esc(x.phone||'—')}</span>`}<span>👨‍🌾 ${fCount(x,d)} farmers</span><span>🌴 ${N(t.all)} trees</span></div>
+ <div class="bar" style="margin-top:10px;display:flex">${K.map(k=>`<i style="width:${t.all+t.lost?t[k[0]]/(t.all+t.lost)*100:0}%;background:${k[2]};border-radius:0"></i>`).join('')}</div></div>`}).join('')+'</div>'}
+function farmerView(m){const t=sum(m.records);
+ return `<div class="card" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><div><h2>👨‍🌾 ${esc(m.name)}</h2><span style="color:var(--mu)">📞 ${esc(m.phone||'—')}</span></div><button class="btn" ${can('r')?'':'disabled'} onclick="recForm()">+ Add crop record</button></div>${tags(t)}</div>
+ ${m.records.length?'<div class="grid c2">'+m.records.map(r=>{const s=sum([r]);return `<div class="card rec">${r.img?`<img class="ph" src="${r.img}" alt="${esc(r.crop)} trees">`:'<div class="ph">🌴</div>'}<div><h3>${esc(r.crop)}</h3><small style="color:var(--mu)">${r.date}${r.note?' · '+esc(r.note):''}</small>${tags(r)}${can('r')?`<button class="btn sm sec" onclick="recForm('${r.id}')">Edit</button> <button class="btn sm sec" onclick="delRec('${r.id}')">Delete</button>`:''}</div></div>`}).join('')+'</div>':'<div class="card empty">No cash crop records yet for this farmer.</div>'}`}
+function perf(){const all=flat(),rs=all.map(e=>e.r),farmers=D.provinces.flatMap(p=>p.llgs.flatMap(l=>l.clans.flatMap(c=>c.families.flatMap(f=>f.farmers)))),
+ comp=farmers.length?farmers.filter(f=>f.records.length).length/farmers.length*100:0,ph=rs.length?rs.filter(r=>r.img).length/rs.length*100:0,kb=new Blob([JSON.stringify(D)]).size/1024,wk=rs.filter(r=>Date.now()-new Date(r.date)<7*864e5).length;
+ const sc=D.provinces.map(p=>{const t=sum(recsOf(p,0)),tot=t.all+t.lost||1;const prod=(t.mat+t.harv)/tot,surv=1-t.lost/tot;return{n:p.name,s:Math.round(100*(.6*prod+.4*surv)),t,loss:t.lost/tot*100}}).sort((a,b)=>b.s-a.s);
+ const m=(l,v,c)=>`<div style="margin:12px 0"><div style="display:flex;justify-content:space-between"><span>${l}</span><b>${Math.round(v)}%</b></div><div class="bar"><i style="width:${Math.min(100,v)}%;background:${c}"></i></div></div>`;
+ return liveBar()+`<div class="grid c2"><div class="card"><h3>System health</h3>${m('Farmers with at least one record',comp,'#2f7bff')}${m('Records with a tree photo',ph,'#3b82c4')}
+ <div class="tags"><span class="chip">${N(rs.length)} records</span><span class="chip">${N(farmers.length)} farmers</span><span class="chip">${wk} added this week</span><span class="chip">${kb.toFixed(0)} KB</span><span class="chip">${DB?'☁️ Cloud connected':'💾 Browser only'}</span><span class="chip">Last saved ${tm(LS)}</span><span class="chip">Last update from others ${tm(LR)}</span></div></div>
+ <div class="card"><h3>Province performance score</h3><p style="color:var(--mu);margin:0 0 6px;font-size:13px">60% productive trees (matured + to harvest) and 40% survival.</p>${sc.map(s=>m(esc(s.n)+` <small style="color:var(--mu)">loss ${s.loss.toFixed(1)}%</small>`,s.s,s.s>=70?'#2f7bff':s.s>=55?'#38bdf8':'#ef4444')).join('')}</div></div>`}
+function admin(){const isA=can('u');
+ return `<div class="grid c2"><div class="card" style="grid-column:1/-1"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3>Users &amp; roles</h3><button class="btn" ${isA?'':'disabled title="Only a Super Admin can manage users"'} onclick="userForm()">+ Add user</button></div>
+ <div class="scroll"><table class="tbl"><tr><th>Name</th><th>Role</th><th>Area</th><th>Status</th><th>Actions</th></tr>${D.users.map(u=>`<tr><td><b>${esc(u.name)}</b><br><small style="color:var(--mu)">${esc(u.email||'')}${u.phone?' · 💬 '+esc(u.phone):''}</small></td><td>${isA?`<select onchange="setRole('${u.id}',this.value)" style="width:auto">${Object.keys(ROLES).map(r=>`<option ${r==u.role?'selected':''}>${r}</option>`).join('')}</select>`:`<span class="role" style="background:${ROLES[u.role].c}">${u.role}</span>`}</td><td>${esc(u.scope)}</td><td><button class="btn sm ${u.on?'':'sec'}" ${isA?'':'disabled'} onclick="toggleU('${u.id}')">${u.on?'Active':'Disabled'}</button></td><td style="white-space:nowrap">${isA?`<button class="btn sm sec" onclick="userForm('${u.id}')">Edit</button> <button class="btn sm sec" onclick="delUser('${u.id}')">Delete</button>`:'—'}</td></tr>`).join('')}</table></div></div>
+ <div class="card"><h3>Permission matrix</h3><div class="scroll"><table class="tbl"><tr><th>Role</th><th>Manage structure</th><th>Edit records</th><th>Manage users</th><th>Edit/delete anything</th></tr>${Object.entries(ROLES).map(([n,r])=>`<tr><td><span class="role" style="background:${r.c}">${n}</span></td><td>${r.s?'✅':'—'}</td><td>${r.r?'✅':'—'}</td><td>${r.u?'✅':'—'}</td><td>${r.x?'✅':'—'}</td></tr>`).join('')}</table></div></div>
+ <div class="card"><h3>Activity log</h3>${D.log.length?D.log.slice(0,8).map(l=>`<div style="padding:6px 0;border-bottom:1px solid var(--ln);font-size:13px"><b>${esc(l.u)}</b> ${esc(l.m)}<br><small style="color:var(--mu)">${new Date(l.t).toLocaleString()}</small></div>`).join(''):'<div class="empty">Actions you take will be listed here.</div>'}</div>${isA?`<div class="card" style="grid-column:1/-1;border-color:var(--rd)"><h3>Super Admin controls</h3><p style="color:var(--mu);margin:0 0 10px;font-size:13px">Super Admins can edit or delete any province, LLG, clan, family, farmer, record, photo and user. These tools affect the whole system.</p><button class="btn sec" onclick="clearLog()">Clear activity log</button> <button class="btn dg" onclick="resetAll()">Reset farm data to sample</button> <button class="btn dg" onclick="clearAll()">Delete ALL farm data</button></div>`:''}</div>`}
+/* ---------- actions ---------- */
+const T={dash:['Dashboard','Cash crop health across every province'],browse:['Province Portal','Drill down from province to farmer records'],perf:['System Performance','Data quality and province scorecards'],import:['Paper Import','Turn forms, spreadsheets and photos into records'],admin:['Admin & Roles','Control who can see and change data']};
+function R(){chip();document.querySelectorAll('.nb').forEach(b=>b.classList.toggle('on',b.dataset.v==view));document.getElementById('ttl').textContent=T[view][0];document.getElementById('sub').textContent=T[view][1];
+ document.getElementById('who').innerHTML=`<b>${esc(me().name)}</b> <span class="role" style="background:${ROLES[me().role].c}">${me().role}</span>`;
+ document.getElementById('v').innerHTML={dash,browse,perf,admin,import:imp}[view]();renderDet()}
+function go(v){view=v;R()}function crumb(n){path=path.slice(0,n);R()}function drill(id){path.push(id);R()}
+function modal(h){document.getElementById('md').innerHTML=h;document.getElementById('ov').classList.add('on')}
+function closeM(){document.getElementById('ov').classList.remove('on')}
+const val=id=>document.getElementById(id).value.trim();
+function addNode(){const d=path.length;modal(`<h3>Add ${LV[d]}</h3><label>${LV[d]} name</label><input id="fn" autofocus>${d==4?'<label>Phone (optional)</label><input id="fp">':''}<div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveNode()">Save ${LV[d].toLowerCase()}</button></div>`)}
+function saveNode(){const d=path.length,name=val('fn');if(!name)return toast('Enter a name first.');const o={id:uid(['p','l','c','f','m'][d]),name};
+ if(d==4){o.phone=val('fp');o.records=[]}else if(d<4)o[CK[d]]=[];
+ (d?nodeAt(path)[CK[d-1]]:D.provinces).push(o);act(`added ${LV[d]} “${name}”`);closeM();R()}
+function delNode(id){const d=path.length;modal(`<h3>Delete this ${LV[d].toLowerCase()}?</h3><p>Everything inside it, including crop records and photos, will be removed.</p><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Keep it</button><button class="btn dg" onclick="doDel('${id}')">Delete</button></div>`)}
+function doDel(id){const d=path.length,l=d?nodeAt(path)[CK[d-1]]:D.provinces,i=l.findIndex(x=>x.id==id);act(`deleted ${LV[d]} “${l[i].name}”`);l.splice(i,1);closeM();R()}
+function recForm(id){const m=nodeAt(path),r=m.records.find(x=>x.id==id)||{crop:'',sap:0,mat:0,harv:0,lost:0,other:0,img:'',note:''};pend=r.img;window._rid=id||null;
+ modal(`<h3>${id?'Edit':'Add'} crop record · ${esc(m.name)}</h3><label>Cash crop</label><input id="rc" list="cl" value="${esc(r.crop)}" placeholder="e.g. Cocoa"><datalist id="cl">${CROPS.map(c=>`<option>${c}</option>`).join('')}</datalist>
+ <div class="f2">${K.map(k=>`<div><label>${k[1]}</label><input id="r_${k[0]}" type="number" min="0" value="${r[k[0]]}"></div>`).join('')}</div><label>Note (optional)</label><input id="rn" value="${esc(r.note)}">
+ <label>Photo of the trees</label><input type="file" accept="image/*" onchange="pick(this)"><img id="pv" class="ph" style="width:100%;height:150px;margin-top:8px;${r.img?'':'display:none'}" src="${r.img||''}" alt="Preview">
+ <div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveRec()">Save record</button></div>`)}
+function pick(inp){const f=inp.files[0];if(!f)return;const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,520/im.width),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);pend=c.toDataURL('image/jpeg',.72);const p=document.getElementById('pv');p.src=pend;p.style.display='block'};im.src=fr.result};fr.readAsDataURL(f)}
+async function saveRec(){const crop=val('rc');if(!crop)return toast('Enter the cash crop name.');const m=nodeAt(path);let r=m.records.find(x=>x.id==window._rid);if(!r){r={id:uid('r'),date:new Date().toISOString().slice(0,10)};m.records.unshift(r)}
+ Object.assign(r,{crop,note:val('rn'),img:pend||''});K.forEach(k=>r[k[0]]=Math.max(0,+val('r_'+k[0])||0));if(r.img&&r.img.startsWith('data:'))await upImg(r);act(`saved ${crop} record for ${m.name}`);closeM();R();toast('Record saved')}
+function delRec(id){const m=nodeAt(path);m.records=m.records.filter(r=>r.id!=id);act(`deleted a record for ${m.name}`);R()}
+function userForm(){modal(`<h3>Add user</h3><label>Full name</label><input id="un"><label>Role</label><select id="ur">${Object.keys(ROLES).map(r=>`<option>${r}</option>`).join('')}</select><label>Area (province or LLG)</label><input id="us" value="National"><div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveUser()">Add user</button></div>`)}
+function saveUser(){const n=val('un');if(!n)return toast('Enter the user’s name.');D.users.push({id:uid('u'),name:n,role:val('ur'),scope:val('us')||'National',on:1});act(`added user ${n}`);closeM();R()}
+function setRole(id,r){const u=D.users.find(x=>x.id==id);u.role=r;act(`set ${u.name} to ${r}`);R()}
+function toggleU(id){const u=D.users.find(x=>x.id==id);if(u.id==SID)return toast('You can’t disable your own account.');u.on=u.on?0:1;act(`${u.on?'enabled':'disabled'} ${u.name}`);R()}
+document.querySelectorAll('.nb').forEach(b=>b.onclick=()=>go(b.dataset.v));
+
+document.getElementById('ov').onclick=e=>{if(e.target.id=='ov')closeM()};
+/* ---------- sign-in (Supabase magic link) ---------- */
+let SID=null,pendEmail='',booting=false,subbed=false;
+const loadMsg=t=>{const l=document.getElementById('login');document.querySelector('.app').style.display='none';l.style.display='grid';l.innerHTML='<div class="lc"><div class="logo" style="margin-bottom:12px">\ud83c\udf34</div><p>'+t+'</p></div>'};
+function showApp(){document.getElementById('login').style.display='none';document.querySelector('.app').style.display='';R()}
+function showLogin(){SID=null;document.querySelector('.app').style.display='none';document.getElementById('login').style.display='grid';loginStep1()}
+let authMode='in',recovering=false;
+function toggleAuth(){authMode=authMode=='in'?'up':'in';loginStep1()}
+function loginStep1(msg){const up=authMode=='up';document.getElementById('login').innerHTML=`<div class="lc"><div class="logo" style="margin-bottom:12px">🌴</div><h1 style="font-size:26px">${up?'Create your account':'Sign in to AgriConnect'}</h1><p style="color:var(--mu)">${up?'Use the email your Super Admin invited. You can open the app once they approve you.':'Sign in with your email and password.'}</p>${msg?`<div class="err">${msg}</div>`:''}<label>Email address</label><input id="le" type="email" autocomplete="email" value="${esc(pendEmail)}"><label>Password</label><input id="lp" type="password" autocomplete="${up?'new-password':'current-password'}" onkeydown="if(event.key=='Enter')doAuth()">${up?`<label>Confirm password</label><input id="lp2" type="password" autocomplete="new-password" onkeydown="if(event.key=='Enter')doAuth()">`:''}<button class="btn" style="width:100%;margin-top:12px" onclick="doAuth()">${up?'Create account':'Sign in'}</button><p style="margin-top:14px"><button class="btn sm sec" onclick="toggleAuth()">${up?'Already have an account? Sign in':'New here? Create an account'}</button> ${up?'':'<button class="btn sm sec" onclick="forgotPw()">Forgot password</button>'}</p></div>`}
+async function doAuth(){const em=val('le').toLowerCase(),pw=document.getElementById('lp').value;pendEmail=em;
+ if(!/^\S+@\S+\.\S+$/.test(em))return loginStep1('Enter a valid email address.');if(!pw)return loginStep1('Enter your password.');
+ if(authMode=='in'){const {error}=await sb.auth.signInWithPassword({email:em,password:pw});if(error)return loginStep1(esc(error.message));return boot()}
+ if(pw.length<8)return loginStep1('Use at least 8 characters for your password.');if(pw!==document.getElementById('lp2').value)return loginStep1('The two passwords don’t match.');
+ const {data,error}=await sb.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}});if(error)return loginStep1(esc(error.message));if(data.session)return boot();loginStep2()}
+function loginStep2(){document.getElementById('login').innerHTML=`<div class="lc"><h1 style="font-size:24px">✉️ Confirm your email</h1><p style="color:var(--mu)">We sent a confirmation link to <b>${esc(pendEmail)}</b>. Open it, then come back here and sign in with your password.</p><button class="btn sec" onclick="authMode='in';loginStep1()">Back to sign in</button></div>`}
+async function forgotPw(){const em=val('le').toLowerCase();pendEmail=em;if(!/^\S+@\S+\.\S+$/.test(em))return loginStep1('Type your email above first, then tap Forgot password.');const {error}=await sb.auth.resetPasswordForEmail(em,{redirectTo:location.origin+location.pathname});if(error)return loginStep1(esc(error.message));loginStep1('If that email has an account, a reset link is on its way.')}
+function showRecovery(){document.querySelector('.app').style.display='none';const l=document.getElementById('login');l.style.display='grid';l.innerHTML=`<div class="lc"><h1 style="font-size:24px">Set a new password</h1><label>New password (8+ characters)</label><input id="lp" type="password" autocomplete="new-password" onkeydown="if(event.key=='Enter')setNewPw()"><button class="btn" style="width:100%;margin-top:12px" onclick="setNewPw()">Save password</button></div>`}
+async function setNewPw(){const pw=document.getElementById('lp').value;if(pw.length<8)return toast('Use at least 8 characters.');const {error}=await sb.auth.updateUser({password:pw});if(error)return toast(error.message);recovering=false;toast('Password updated');boot()}
+function pwForm(){modal(`<h3>Change password</h3><label>New password (8+ characters)</label><input id="np1" type="password" autocomplete="new-password"><label>Confirm new password</label><input id="np2" type="password" autocomplete="new-password"><div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="savePw()">Save password</button></div>`)}
+async function savePw(){const a=document.getElementById('np1').value,b=document.getElementById('np2').value;if(a.length<8)return toast('Use at least 8 characters.');if(a!==b)return toast('The two passwords don’t match.');const {error}=await sb.auth.updateUser({password:a});if(error)return toast(error.message);closeM();toast('Password changed')}
+function showPending(u){document.querySelector('.app').style.display='none';const l=document.getElementById('login');l.style.display='grid';l.innerHTML=`<div class="lc"><h1 style="font-size:24px">⏳ Waiting for approval</h1><p style="color:var(--mu)">You’re signed in${u?' as <b>'+esc(u.email)+'</b>':''}, but a Super Admin hasn’t activated your account yet. Ask them to approve you in Admin &amp; Roles, then sign in again.</p><button class="btn sec" onclick="signOut()">Sign out</button></div>`}
+async function signOut(){try{act('signed out')}catch(e){}try{await sb.auth.signOut()}catch(e){}path=[];view='dash';D={provinces:[],users:[],log:[]};showLogin()}
+async function boot(){if(booting)return;booting=true;loadMsg('Loading…');
+ try{const {data:{session}}=await sb.auth.getSession();if(!session){showLogin();return}SID=session.user.id;await loadAll();const u=D.users.find(x=>x.id==SID);if(!u||!u.on){showPending(u);return}showApp();subscribe()}
+ catch(e){loadMsg('Couldn’t load your data: '+esc(e.message||e)+'<br><br><button class="btn" onclick="location.reload()">Try again</button>')}finally{booting=false}}
+/* ---------- dashboard drill-down ---------- */
+let DET=null;
+const KD={'Farmers':"'farmers'",'Total trees':"'metric','all'",'Saplings':"'metric','sap'",'Matured':"'metric','mat'",'To harvest':"'metric','harv'",'Trees lost':"'metric','lost'"},MT={all:'Total trees',sap:'Saplings',mat:'Matured trees',harv:'Trees to be harvested',lost:'Trees lost',other:'Other trees'};
+const LVN=[['pid','p','Province'],['lid','l','LLG'],['cid','c','Clan'],['fid','f','Family'],['mid','m','Farmer']];
+const monthName=k=>new Date(k+'-15T12:00:00').toLocaleString('en',{month:'long',year:'numeric'});
+function det(kind,key,k2){DET={mode:kind=='farmers'?'f':'r',spec:{},metric:'all',by:'loc',base:kind=='farmers'?'All farmers':'Trees'};
+ if(kind=='metric'){DET.metric=key;DET.base=MT[key]}
+ if(kind=='crop'){DET.spec.crop=key;DET.metric=k2||'all';DET.base=key+(k2?' · '+MT[k2]:'')}
+ if(kind=='prov'){DET.spec.pid=key;DET.base='Province'}
+ if(kind=='month'){DET.spec.month=key;DET.base='Recorded in '+monthName(key)}
+ if(kind=='farmer'){DET.spec.mid=key;DET.base='Farmer'}
+ document.getElementById('dt').classList.add('on');renderDet()}
+function closeDet(){DET=null;document.getElementById('dt').classList.remove('on')}
+function dEntries(){const s=DET.spec,out=[];D.provinces.forEach(p=>{if(s.pid&&p.id!=s.pid)return;p.llgs.forEach(l=>{if(s.lid&&l.id!=s.lid)return;l.clans.forEach(c=>{if(s.cid&&c.id!=s.cid)return;c.families.forEach(f=>{if(s.fid&&f.id!=s.fid)return;f.farmers.forEach(m=>{if(s.mid&&m.id!=s.mid)return;const recs=m.records.filter(r=>(!s.crop||r.crop==s.crop)&&(!s.month||(r.date||'').slice(0,7)==s.month));if(recs.length||(DET.mode=='f'&&!s.crop&&!s.month))out.push({p,l,c,f,m,recs})})})})})});return out}
+function ddrill(i){const x=window._dr[i];if(DET.by=='crop')DET.spec.crop=x.id;else{const lv=LVN.find(y=>!DET.spec[y[0]]);DET.spec[lv[0]]=x.id}renderDet()}
+function unspec(k){delete DET.spec[k];if(k=='pid'){['lid','cid','fid','mid'].forEach(x=>delete DET.spec[x])}renderDet()}
+function setBy(b){DET.by=b;renderDet()}
+function goP(ids){path=ids?ids.split(','):[];view='browse';closeDet();R()}
+function renderDet(){if(!DET)return;const el=document.getElementById('dtm'),st=el.scrollTop,s=DET.spec,es=dEntries(),mt=DET.metric,allr=es.flatMap(e=>e.recs.map(r=>({...e,r}))),t=sum(allr.map(x=>x.r)),fs=new Set(es.map(e=>e.m.id)),lv=DET.by=='crop'?null:LVN.find(x=>!s[x[0]]);
+ const first=es[0],cr=[];LVN.forEach(x=>{if(s[x[0]])cr.push([x[0],first?first[x[1]].name:x[2]])});if(s.crop)cr.push(['crop','Crop: '+s.crop]);if(s.month)cr.push(['month',monthName(s.month)]);
+ const ids=[];for(const x of LVN){if(s[x[0]]&&first)ids.push(first[x[1]].id);else break}
+ const g=new Map(),add=(id,name,e,recs)=>{let x=g.get(id);if(!x){x={id,name,fs:new Set(),n:0,recs:[]};g.set(id,x)}x.fs.add(e.m.id);x.n+=recs.length;x.recs.push(...recs)};
+ es.forEach(e=>{if(DET.by=='crop'){const by={};e.recs.forEach(r=>(by[r.crop]=by[r.crop]||[]).push(r));Object.entries(by).forEach(([c,rs])=>add(c,c,e,rs))}else if(lv){const o=e[lv[1]];add(o.id,o.name,e,e.recs)}});
+ const rows=[...g.values()].map(x=>({...x,t:sum(x.recs)})).sort((a,b)=>b.t[mt]-a.t[mt]);window._dr=rows;const mx=Math.max(1,...rows.map(r=>r.t.all+r.t.lost));
+ const chip=(c,l,v)=>`<span class="chip" style="${mt==l?'border-color:'+c+';font-weight:700':''}"><i class="dot" style="background:${c}"></i>${l=='all'?'Total':MT[l]||l} <b>${N(v)}</b></span>`;
+ const list=DET.mode=='f'?es.map(e=>({...e,v:sum(e.recs)[mt]})).sort((a,b)=>b.v-a.v).slice(0,60):allr.map(x=>({...x,v:sum([x.r])[mt]})).sort((a,b)=>b.v-a.v).slice(0,60);
+ const loc=e=>esc(e.p.name)+' › '+esc(e.l.name)+' › '+esc(e.c.name)+' › '+esc(e.f.name);
+ const open=e=>`<button class="btn sm sec" onclick="goP('${e.p.id},${e.l.id},${e.c.id},${e.f.id},${e.m.id}')">Open</button>${can('x')?` <button class="btn sm" onclick="${e.r?`adminRec('${e.m.id}','${e.r.id}')`:`adminFarmer('${e.m.id}')`}">✏️ Edit</button>`:''}`;
+ el.innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><div><h2>${esc(DET.base)}</h2><span class="chip" style="margin-top:6px"><i class="dot pulse" style="background:#38bdf8"></i> Live · ${tm(new Date())}</span></div><div><button class="btn sec" onclick="goP('${ids.join(',')}')">Open in Province Portal</button> <button class="btn" onclick="closeDet()">Close</button></div></div>
+ <div class="tags" style="margin-top:10px">${cr.map(c=>`<button class="chip" style="cursor:pointer" onclick="unspec('${c[0]}')" title="Remove this filter">${esc(c[1])} ✕</button>`).join('')}</div>
+ <div class="tags"><span class="chip">👨‍🌾 <b>${fs.size}</b> farmers</span><span class="chip">📝 <b>${allr.length}</b> records</span>${chip('#2f7bff','all',t.all)}${K.map(k=>chip(k[2],k[0],t[k[0]])).join('')}</div>
+ ${es.length?`<h3 style="margin-top:14px">By ${DET.by=='crop'?'crop':lv?lv[2]:'farmer'} <small style="color:var(--mu);font-weight:400">· tap a row to drill in</small></h3><div class="tags"><button class="btn sm ${DET.by=='loc'?'':'sec'}" onclick="setBy('loc')">Location</button><button class="btn sm ${DET.by=='crop'?'':'sec'}" onclick="setBy('crop')">Crop</button></div>
+ ${rows.length?`<div class="scroll"><table class="tbl"><tr><th>Name</th><th>Mix</th><th>Farmers</th><th>Records</th><th>Saplings</th><th>Matured</th><th>To harvest</th><th>Lost</th><th>Other</th><th>Total</th></tr>${rows.map((r,i)=>`<tr class="tapr" tabindex="0" onclick="ddrill(${i})" onkeydown="if(event.key=='Enter')ddrill(${i})"><td><b>${esc(r.name)}</b></td><td><div class="gb">${K.map(k=>`<i style="width:${r.t[k[0]]/mx*100}%;background:${k[2]}"></i>`).join('')}</div></td><td>${r.fs.size}</td><td>${r.n}</td>${K.map(k=>`<td style="${mt==k[0]?'font-weight:700':''}">${N(r.t[k[0]])}</td>`).join('')}<td style="${mt=='all'?'font-weight:700':''}">${N(r.t.all)}</td></tr>`).join('')}</table></div>`:''}
+ <h3 style="margin-top:14px">${DET.mode=='f'?'Farmers':'Records'} <small style="color:var(--mu);font-weight:400">· highest ${esc(mt=='all'?'total':MT[mt].toLowerCase())} first${(DET.mode=='f'?es.length:allr.length)>60?', top 60':''}</small></h3>
+ <div class="scroll"><table class="tbl">${DET.mode=='f'?`<tr><th>Farmer</th><th>Location</th><th>Records</th><th>Total trees</th><th>Lost</th><th></th></tr>${list.map(e=>{const x=sum(e.recs);return `<tr><td><b>${esc(e.m.name)}</b></td><td>${loc(e)}</td><td>${e.recs.length}</td><td>${N(x.all)}</td><td>${N(x.lost)}</td><td>${open(e)}</td></tr>`}).join('')}`:`<tr><th></th><th>Farmer</th><th>Crop</th><th>Location</th><th>Saplings</th><th>Matured</th><th>To harvest</th><th>Lost</th><th>Other</th><th>Date</th><th></th></tr>${list.map(e=>`<tr><td>${e.r.img?`<img src="${e.r.img}" alt="" style="width:40px;height:40px;border-radius:8px;object-fit:cover">`:'🌴'}</td><td><b>${esc(e.m.name)}</b></td><td>${esc(e.r.crop)}</td><td>${loc(e)}</td><td>${N(e.r.sap)}</td><td>${N(e.r.mat)}</td><td>${N(e.r.harv)}</td><td>${N(e.r.lost)}</td><td>${N(e.r.other)}</td><td>${e.r.date}</td><td>${open(e)}</td></tr>`).join('')}`}</table></div>`:'<div class="empty">Nothing matches this view right now. It will fill in as records are added.</div>'}`;el.scrollTop=st}
+document.getElementById('dt').onclick=e=>{if(e.target.id=='dt')closeDet()};document.addEventListener('keydown',e=>{if(e.key=='Escape'&&DET)closeDet()});
+/* ---------- super admin: edit from detail screen ---------- */
+function findM(mid){for(const p of D.provinces)for(const l of p.llgs)for(const c of l.clans)for(const f of c.families){const m=f.farmers.find(x=>x.id==mid);if(m)return{p,l,c,f,m}}return null}
+function adminRec(mid,rid){if(!can('x'))return;const x=findM(mid);if(!x)return toast('That farmer no longer exists.');const r=x.m.records.find(y=>y.id==rid);if(!r)return toast('That record no longer exists.');pend=r.img;window._am=mid;window._ar=rid;
+ modal(`<h3>Edit record · ${esc(x.m.name)}</h3><label>Cash crop</label><input id="rc" list="cl" value="${esc(r.crop)}"><datalist id="cl">${CROPS.map(c=>`<option>${c}</option>`).join('')}</datalist>
+ <div class="f2">${K.map(k=>`<div><label>${k[1]}</label><input id="r_${k[0]}" type="number" min="0" value="${r[k[0]]}"></div>`).join('')}</div><label>Date recorded</label><input id="rd" type="date" value="${esc(r.date)}"><label>Note</label><input id="rn" value="${esc(r.note)}">
+ <label>Photo of the trees</label><input type="file" accept="image/*" onchange="pick(this)"><img id="pv" class="ph" style="width:100%;height:150px;margin-top:8px;${r.img?'':'display:none'}" src="${r.img||''}" alt="Preview">
+ <div style="margin-top:14px;display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap"><div><button class="btn dg" onclick="askDelRec()">Delete record</button> <button class="btn sec" onclick="adminFarmer('${mid}')">Edit farmer &amp; location</button></div><div><button class="btn sec" onclick="closeM()">Cancel</button> <button class="btn" onclick="saveAdminRec()">Save changes</button></div></div>`)}
+async function saveAdminRec(){if(!can('x'))return;const x=findM(window._am);if(!x)return closeM();const r=x.m.records.find(y=>y.id==window._ar);if(!r)return closeM();const crop=val('rc');if(!crop)return toast('Enter the cash crop name.');
+ Object.assign(r,{crop,note:val('rn'),date:val('rd')||r.date,img:pend||''});K.forEach(k=>r[k[0]]=Math.max(0,Math.round(+val('r_'+k[0]))||0));if(r.img&&r.img.startsWith('data:'))await upImg(r);act(`edited ${crop} record for ${x.m.name}`);closeM();R();toast('Record updated')}
+function askDelRec(){modal(`<h3>Delete this record?</h3><p>This removes it for everyone and the totals update straight away.</p><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Keep it</button><button class="btn dg" onclick="doDelAdminRec()">Delete record</button></div>`)}
+function doDelAdminRec(){if(!can('x'))return;const x=findM(window._am);if(x){x.m.records=x.m.records.filter(y=>y.id!=window._ar);act(`deleted a record for ${x.m.name}`)}closeM();R();toast('Record deleted')}
+function adminFarmer(mid){if(!can('x'))return;const x=findM(mid);if(!x)return toast('That farmer no longer exists.');window._am=mid;
+ const f=(id,l,v)=>`<div><label>${l}</label><input id="${id}" value="${esc(v)}"></div>`;
+ modal(`<h3>Edit farmer &amp; location</h3><p style="color:var(--mu);font-size:13px">Renaming a province, LLG, clan or family renames it for everyone inside it.</p><div class="f2">${f('af_m','Farmer name',x.m.name)}${f('af_ph','Phone',x.m.phone||'')}${f('af_f','Family',x.f.name)}${f('af_c','Clan',x.c.name)}${f('af_l','LLG',x.l.name)}${f('af_p','Province',x.p.name)}</div>
+ <div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveAdminFarmer()">Save changes</button></div>`)}
+function saveAdminFarmer(){if(!can('x'))return;const x=findM(window._am);if(!x)return closeM();const v={m:val('af_m'),f:val('af_f'),c:val('af_c'),l:val('af_l'),p:val('af_p')};if(Object.values(v).some(s=>!s))return toast('Every name is required.');
+ x.m.name=v.m;x.m.phone=val('af_ph');x.f.name=v.f;x.c.name=v.c;x.l.name=v.l;x.p.name=v.p;act(`edited details for ${v.m} (${v.p})`);closeM();R();toast('Details updated')}
+const sb=window.supabase.createClient("https://cwthxuwtsqhoavcytbvc.supabase.co","eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImN3dGh4dXd0c3Fob2F2Y3l0YnZjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ5NTQyNTksImV4cCI6MjA5MDUzMDI1OX0.v3faPKbG0p4f50uTKnwnKEi9jPhk0BBEA43Jrk-OeJs",{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+sb.auth.onAuthStateChange((ev,ses)=>{if(ev==="PASSWORD_RECOVERY"){recovering=true;showRecovery()}else if(ev==="SIGNED_OUT"&&SID){SID=null;showLogin()}else if(ev==="SIGNED_IN"&&ses&&!SID&&!booting&&!recovering)setTimeout(boot,0)});
+/* ---------- Supabase data layer ---------- */
+let DB=true,CS='saved',CE='',SNAP={},wt=null,wbusy=false,LS=null,LR=null,rt=null;
+const RL={super_admin:'Super Admin',province_admin:'Province Admin',llg_officer:'LLG Officer',field_officer:'Field Officer',viewer:'Viewer'},RE=Object.fromEntries(Object.entries(RL).map(([k,v])=>[v,k]));
+const CSL={saving:'⏳ Saving…',saved:'☁️ Saved',error:'⚠️ Not saved'};
+function chip(){const b=document.getElementById('cs');if(b){b.textContent=CSL[CS];b.title=CS=='error'?(CE||'Saving failed. Tap to retry.'):'Tap to refresh from the database'}}
+const tm=d=>d?d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'}):'—';
+function liveBar(){return `<div class="chip" style="margin-bottom:12px"><i class="dot pulse" style="background:#38bdf8"></i> Live · synced across devices · refreshed ${tm(new Date())}</div>`}
+async function fetchAll(t){let out=[],from=0;for(;;){const {data,error}=await sb.from(t).select('*').order('created_at',{ascending:true}).order('id').range(from,from+999);if(error)throw error;out=out.concat(data);if(data.length<1000)return out;from+=1000}}
+async function loadAll(){
+ const [P,L,C,F,M,X,U]=await Promise.all(['provinces','llgs','clans','families','farmers','crop_records','profiles'].map(fetchAll));
+ const g=await sb.from('activity_log').select('*').order('created_at',{ascending:false}).limit(25);if(g.error)throw g.error;
+ const paths=X.filter(r=>r.photo_path).map(r=>r.photo_path),urls={};
+ if(paths.length){const {data}=await sb.storage.from('photos').createSignedUrls(paths,3600);(data||[]).forEach(x=>{if(x.signedUrl)urls[x.path]=x.signedUrl})}
+ const by=(a,k)=>a.reduce((o,x)=>((o[x[k]]=o[x[k]]||[]).push(x),o),{});
+ const lb=by(L,'province_id'),cb=by(C,'llg_id'),fb=by(F,'clan_id'),mb=by(M,'family_id'),rb=by(X,'farmer_id');
+ D.provinces=P.map(p=>({id:p.id,name:p.name,llgs:(lb[p.id]||[]).map(l=>({id:l.id,name:l.name,clans:(cb[l.id]||[]).map(c=>({id:c.id,name:c.name,families:(fb[c.id]||[]).map(f=>({id:f.id,name:f.name,farmers:(mb[f.id]||[]).map(m=>({id:m.id,name:m.name,phone:m.phone,records:(rb[m.id]||[]).map(r=>({id:r.id,crop:r.crop,sap:r.saplings,mat:r.matured,harv:r.to_harvest,lost:r.lost,other:r.other,note:r.note,date:r.recorded_on,imgPath:r.photo_path||'',img:r.photo_path?(urls[r.photo_path]||''):''})).sort((a,b)=>b.date.localeCompare(a.date))}))}))}))}))}));
+ D.users=U.map(u=>({id:u.id,name:u.full_name||u.email,email:u.email,phone:u.phone,role:RL[u.role],scope:u.scope,on:u.active?1:0}));
+ D.log=g.data.map(x=>({t:x.created_at,u:x.user_name,m:x.message}));SNAP=snap()}
+function rows(){const T={provinces:[],llgs:[],clans:[],families:[],farmers:[],crop_records:[],profiles:[]};
+ D.provinces.forEach(p=>{T.provinces.push({id:p.id,name:p.name});p.llgs.forEach(l=>{T.llgs.push({id:l.id,province_id:p.id,name:l.name});l.clans.forEach(c=>{T.clans.push({id:c.id,llg_id:l.id,name:c.name});c.families.forEach(f=>{T.families.push({id:f.id,clan_id:c.id,name:f.name});f.farmers.forEach(m=>{T.farmers.push({id:m.id,family_id:f.id,name:m.name,phone:m.phone||''});m.records.forEach(r=>T.crop_records.push({id:r.id,farmer_id:m.id,crop:r.crop,saplings:r.sap|0,matured:r.mat|0,to_harvest:r.harv|0,lost:r.lost|0,other:r.other|0,note:r.note||'',photo_path:r.imgPath||null,recorded_on:r.date}))})})})})});
+ D.users.forEach(u=>T.profiles.push({id:u.id,full_name:u.name==u.email?'':u.name,phone:u.phone||'',role:RE[u.role],scope:u.scope||'National',active:!!u.on}));return T}
+function snap(){const o={};Object.entries(rows()).forEach(([t,a])=>{o[t]={};a.forEach(r=>o[t][r.id]=JSON.stringify(r))});return o}
+function cloudQueue(){if(!SID)return;CS='saving';chip();clearTimeout(wt);wt=setTimeout(flush,600)}
+async function flush(){if(wbusy){wt=setTimeout(flush,500);return}wbusy=true;
+ try{const T=rows(),ORD=['provinces','llgs','clans','families','farmers','crop_records'];
+  for(const t of ORD){const ins=[],ups=[];T[t].forEach(r=>{const s=JSON.stringify(r),o=SNAP[t][r.id];if(o===undefined)ins.push(r);else if(o!==s)ups.push(r)});
+   if(ins.length){const {error}=await sb.from(t).insert(ins);if(error)throw error}
+   for(const r of ups){const {id,...rest}=r;const {error}=await sb.from(t).update(rest).eq('id',id);if(error)throw error}}
+  for(const r of T.profiles){const o=SNAP.profiles[r.id];if(o!==undefined&&o!==JSON.stringify(r)){const {id,...rest}=r;const {error}=await sb.from('profiles').update(rest).eq('id',id);if(error)throw error}}
+  for(const t of [...ORD].reverse().concat(['profiles'])){const now=new Set(T[t].map(r=>r.id)),gone=Object.keys(SNAP[t]||{}).filter(id=>!now.has(id));if(gone.length){const {error}=await sb.from(t).delete().in('id',gone);if(error)throw error}}
+  SNAP=snap();CS='saved';LS=new Date();CE=''}
+ catch(e){CS='error';CE=e.message||'Saving failed.';toast('Not saved: '+CE);try{await loadAll();R()}catch(x){}}
+ wbusy=false;chip()}
+function afterCloud(){for(let i=1;i<=path.length;i++)if(!nodeAt(path.slice(0,i))){path=path.slice(0,i-1);break}
+ const u=D.users.find(x=>x.id==SID);if(!u||!u.on)return showPending(u);
+ if(document.getElementById('ov').classList.contains('on')||(view=='import'&&IMP.rows.length))return;R()}
+async function liveSync(n=0){if(!SID)return;if(CS=='saving'||wbusy){if(n<20)setTimeout(()=>liveSync(n+1),700);return}const b=JSON.stringify(SNAP);try{await loadAll();if(JSON.stringify(SNAP)!==b){LR=new Date();afterCloud()}}catch(e){}}
+function subscribe(){if(subbed)return;subbed=true;sb.channel('agri-live').on('postgres_changes',{event:'*',schema:'public'},()=>{clearTimeout(rt);rt=setTimeout(liveSync,500)}).subscribe()}
+function syncNow(){if(CS=='saving')return toast('Saving…');if(CS=='error')return cloudQueue();liveSync().then(()=>toast('Up to date'))}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&SID&&CS=='saved')liveSync()});
+setInterval(()=>{if(SID&&!document.hidden&&(view=='dash'||view=='perf')&&!document.getElementById('ov').classList.contains('on'))R()},30000);
+const dBlob=u=>{const[h,b]=u.split(','),s=atob(b),a=new Uint8Array(s.length);for(let i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return new Blob([a],{type:(h.match(/:(.*?);/)||[,'image/jpeg'])[1]})};
+async function upImg(r){try{const path=SID+'/'+r.id+'-'+Date.now()+'.jpg',{error}=await sb.storage.from('photos').upload(path,dBlob(r.img),{contentType:'image/jpeg'});if(error)throw error;r.imgPath=path}catch(e){toast('Photo could not be uploaded: '+(e.message||''));r.img='';r.imgPath=''}}
+function userForm(id){const u=D.users.find(x=>x.id==id)||{name:'',role:'Field Officer',scope:'National',email:'',phone:''};window._uid=id||null;
+ modal(`<h3>${id?'Edit':'Invite'} user</h3><label>Full name</label><input id="un" value="${esc(u.name)}"><label>Email (used to sign in)</label><input id="ue" type="email" value="${esc(u.email)}" ${id?'disabled':''}><label>WhatsApp number with country code, e.g. 6757…</label><input id="up" value="${esc(u.phone)}"><label>Role</label><select id="ur">${Object.keys(ROLES).map(r=>`<option ${r==u.role?'selected':''}>${r}</option>`).join('')}</select><label>Area (province or LLG)</label><input id="us" value="${esc(u.scope)}">${id?'':'<p style="font-size:12px;color:var(--mu)">They get this role the first time they sign in with this email.</p>'}<div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveUser()">${id?'Save changes':'Send invite'}</button></div>`)}
+async function saveUser(){const n=val('un'),e=val('ue').toLowerCase(),ph=val('up').replace(/\D/g,''),role=val('ur'),sc=val('us')||'National';if(!n||!/^\S+@\S+\.\S+$/.test(e))return toast('Enter a name and a valid email.');
+ if(window._uid){Object.assign(D.users.find(x=>x.id==window._uid),{name:n,phone:ph,role,scope:sc});act('edited user '+n);closeM();R();return}
+ const {error}=await sb.from('invites').upsert({email:e,full_name:n,phone:ph,role:RE[role],scope:sc});if(error)return toast('Could not save the invite: '+error.message);act('invited '+n+' as '+role);closeM();toast('Invite saved. '+n+' gets the '+role+' role when they first sign in with '+e+'.')}
+async function clearLog(){const {error}=await sb.from('activity_log').delete().gte('id',0);if(error)return toast(error.message);D.log=[];R();toast('Activity log cleared')}
+function clearAll(){modal(`<h3>Delete ALL farm data?</h3><p>Every province, LLG, clan, family, farmer, record and photo will be permanently removed for everyone. Users and roles stay.</p><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn dg" onclick="doClear()">Delete everything</button></div>`)}
+function doClear(){D.provinces=[];path=[];act('deleted all farm data');closeM();R()}
+/* ---------- paper import ---------- */
+let SMP=null,IMP={files:[],rows:[],busy:false,check:false};
+if(window.claude&&claude.use)claude.use('sample').then(s=>{SMP=s;if(SID&&view=='import')R()}).catch(()=>{});
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const norm=s=>String(s||'').toLowerCase().replace(/\b(family|clan|rural|urban)\b/g,'').replace(/\s+/g,' ').trim();
+const toBlob=c=>new Promise(r=>c.toBlob(r,'image/jpeg',.82));
+async function shrink(f){const b=await createImageBitmap(f),s=Math.min(1,1600/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*s;c.height=b.height*s;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return toBlob(c)}
+async function readFile(f){const e=(f.name.split('.').pop()||'').toLowerCase(),o={text:'',images:[]};
+ if(['csv','tsv','txt'].includes(e))o.text=await f.text();
+ else if(['xlsx','xls'].includes(e)){if(!window.XLSX)throw Error('The Excel reader did not load. Check your connection.');const wb=XLSX.read(await f.arrayBuffer());o.text=wb.SheetNames.map(n=>'## Sheet: '+n+'\n'+XLSX.utils.sheet_to_csv(wb.Sheets[n])).join('\n\n')}
+ else if(e=='docx'){if(!window.mammoth)throw Error('The Word reader did not load. Check your connection.');o.text=(await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value}
+ else if(e=='pdf'){if(!window.pdfjsLib)throw Error('The PDF reader did not load. Check your connection.');const pdf=await pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise,n=Math.min(pdf.numPages,30);let t='';
+  for(let i=1;i<=n;i++){const c=await(await pdf.getPage(i)).getTextContent();t+='\n--- Page '+i+' ---\n'+c.items.map(x=>x.str).join(' ')}
+  if(t.replace(/--- Page \d+ ---|\s/g,'').length<40*Math.min(n,3)){for(let i=1;i<=Math.min(pdf.numPages,6);i++){const p=await pdf.getPage(i),v=p.getViewport({scale:1.6}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;await p.render({canvasContext:c.getContext('2d'),viewport:v}).promise;o.images.push(await toBlob(c))}}else o.text=t}
+ else if((f.type||'').startsWith('image/'))o.images=[await shrink(f)];
+ else throw Error('.'+e+' files aren’t supported. Use CSV, Excel, PDF, Word or a photo.');
+ if(!o.text.trim()&&!o.images.length)throw Error('No readable text found in this file.');return o}
+function chunks(t){const L=t.split('\n'),h=L[0],out=[];let cur='';L.forEach(l=>{if(cur.length+l.length>9000&&cur){out.push(cur);cur=h+'\n'}cur+=l+'\n'});if(cur.trim())out.push(cur);return out}
+const clean=r=>{const s=k=>String(r[k]??'').trim(),n=k=>Math.max(0,Math.round(+String(r[k]??0).replace(/,/g,''))||0);return{province:s('province'),llg:s('llg'),clan:s('clan'),family:s('family'),farmer:s('farmer'),phone:s('phone').replace(/\D/g,''),crop:s('crop'),saplings:n('saplings'),matured:n('matured'),toHarvest:n('toHarvest'),lost:n('lost'),other:n('other')}};
+async function extractAll(src,it){const nm={a:[],b:[],c:[],d:[],e:[]};D.provinces.forEach(p=>{nm.a.push(p.name);p.llgs.forEach(l=>{nm.b.push(l.name);l.clans.forEach(c=>{nm.c.push(c.name);c.families.forEach(f=>{nm.d.push(f.name);f.farmers.forEach(m=>nm.e.push(m.name))})})})});
+ const L={a:'provinces',b:'LLGs',c:'clans',d:'families',e:'farmers'},ex=Object.keys(nm).map(k=>L[k]+': '+[...new Set(nm[k])].join(', ').slice(0,1200)).join('\n');
+ const P='You are reading farm records for a cash crop register in Papua New Guinea. The source may be a paper form, a handwritten register or a spreadsheet. Return ONLY JSON like {"records":[{"province":"","llg":"","clan":"","family":"","farmer":"","phone":"","crop":"","saplings":0,"matured":0,"toHarvest":0,"lost":0,"other":0}]}. Make one record per farmer per cash crop. Use "" for text you cannot find and 0 for counts that are not written. Never invent values. If a province, LLG, clan or family appears once as a heading or form field, repeat it on every record it applies to. Column names may differ: seedlings means saplings, mature means matured, ready or harvestable means toHarvest, dead or damaged means lost. When a name clearly matches an existing name below, use the existing spelling.\nExisting names:\n'+ex;
+ const lim=SMP.limits?await SMP.limits():{};if(src.images.length&&!lim.images)throw{code:'images_unavailable'};
+ const imgs=src.images.slice(0,(lim.images&&lim.images.maxCount)||6),parts=src.images.length?['']:chunks(src.text).slice(0,8),rows=[];
+ if(!src.images.length&&chunks(src.text).length>8)it.err='Only the first part of a long file was read.';
+ for(let i=0;i<parts.length;i++){it.st='Extracting with Claude… '+(i+1)+'/'+parts.length;R();const d=await SMP.json(P+(parts[i]?'\n\nFILE CONTENT:\n'+parts[i]:''),imgs.length?{images:imgs}:{}),arr=Array.isArray(d)?d:(d&&d.records)||[];arr.forEach(r=>rows.push(clean(r)))}
+ return rows}
+const EM2={not_granted:'You didn’t allow Claude to read files for this page. Allow it and try again.',rate_limited:'Too many requests, or your Claude usage limit was reached. Try again later.',images_unavailable:'Photos can’t be sent to Claude from this view.',image_rejected:'Claude couldn’t read that image. Try a clearer or smaller photo.',invalid_json:'Claude’s answer wasn’t readable. Try this file again.',upstream_error:'Claude is temporarily unavailable. Try again.',refused:'Claude couldn’t process this file.',sampling_disabled:'Claude isn’t available for this account.'};
+async function runImport(files){IMP.busy=true;IMP.check=false;for(const f of files){const it={name:f.name,st:'Reading…',n:0};IMP.files.push(it);R();try{const src=await readFile(f);const rows=await extractAll(src,it);rows.forEach(r=>IMP.rows.push({inc:1,src:f.name,...r}));it.st='Done';it.n=rows.length}catch(e){it.st='Failed';it.err=EM2[e&&e.code]||(e&&e.message)||'Something went wrong.'}R()}IMP.busy=false;R()}
+function pickF(fl){if(IMP.busy)return toast('Wait for the current files to finish.');if(fl&&fl.length)runImport([...fl])}
+function dropF(e){e.preventDefault();pickF(e.dataTransfer.files)}
+function ed(i,k,v){const r=IMP.rows[i];if(k=='inc'){r.inc=v?1:0;return R()}r[k]=typeof r[k]=='number'?Math.max(0,Math.round(+v)||0):v}
+function clearImp(){IMP.rows=[];IMP.files=[];IMP.check=false;R()}
+const known=r=>{const p=D.provinces.find(x=>norm(x.name)==norm(r.province)),l=p&&p.llgs.find(x=>norm(x.name)==norm(r.llg)),c=l&&l.clans.find(x=>norm(x.name)==norm(r.clan)),f=c&&c.families.find(x=>norm(x.name)==norm(r.family));return !!(f&&f.farmers.some(x=>norm(x.name)==norm(r.farmer)))};
+function commitImp(){const rows=IMP.rows.filter(r=>r.inc);if(!rows.length)return toast('Tick at least one row.');const bad=rows.filter(r=>!(r.province&&r.llg&&r.clan&&r.family&&r.farmer&&r.crop));if(bad.length){IMP.check=true;R();return toast(bad.length+' row(s) are missing a name or crop. Fill the red cells or untick them.')}
+ const get=(list,name,mk)=>{const k=norm(name);let x=list.find(n=>norm(n.name)==k);if(!x){x=mk();list.push(x)}return x},today=new Date().toISOString().slice(0,10);
+ rows.forEach(r=>{const p=get(D.provinces,r.province,()=>({id:uid('p'),name:r.province,llgs:[]})),l=get(p.llgs,r.llg,()=>({id:uid('l'),name:r.llg,clans:[]})),c=get(l.clans,r.clan,()=>({id:uid('c'),name:r.clan,families:[]})),f=get(c.families,r.family,()=>({id:uid('f'),name:r.family,farmers:[]})),m=get(f.farmers,r.farmer,()=>({id:uid('m'),name:r.farmer,phone:r.phone,records:[]}));if(!m.phone&&r.phone)m.phone=r.phone;m.records.unshift({id:uid('r'),crop:r.crop,sap:r.saplings,mat:r.matured,harv:r.toHarvest,lost:r.lost,other:r.other,img:'',note:'Imported from '+r.src,date:today})});
+ act('imported '+rows.length+' record(s) from papers');IMP.rows=IMP.rows.filter(r=>!r.inc);IMP.check=false;save();R();toast(rows.length+' record(s) added to the system')}
+function imp(){if(!can('r'))return '<div class="card empty">Your role can’t add records. Ask a Province Admin, LLG Officer or Field Officer.</div>';
+ if(!SMP)return '<div class="card empty">Paper Import is being connected. It will switch on once the reading service is set up.</div>';
+ const req=['province','llg','clan','family','farmer','crop'],cols=['province','llg','clan','family','farmer','crop','saplings','matured','toHarvest','lost','other'],hd=['Province','LLG','Clan','Family','Farmer','Crop','Saplings','Matured','To harvest','Lost','Other'],sel=IMP.rows.filter(r=>r.inc).length;
+ const cell=(i,k,r)=>`<td><input class="${IMP.check&&req.includes(k)&&!r[k]?'bad':''}" ${typeof r[k]=='number'?'type="number" min="0"':''} value="${esc(r[k])}" oninput="ed(${i},'${k}',this.value)" aria-label="${k}"></td>`;
+ return `<label class="drop" ondragover="event.preventDefault()" ondrop="dropF(event)"><input type="file" multiple hidden accept=".csv,.tsv,.txt,.xlsx,.xls,.pdf,.docx,image/*" onchange="pickF(this.files);this.value=''">📄<b>${IMP.busy?'Reading your files…':'Drop papers here, or tap to choose'}</b><small>CSV, Excel, PDF, Word or photos of paper forms. Choose as many as you like at once.</small></label>
+ ${IMP.files.length?`<div class="tags" style="margin-top:12px">${IMP.files.map(f=>`<span class="chip">${f.st=='Done'?'✅':f.st=='Failed'?'⚠️':'⏳'} ${esc(f.name)} · ${esc(f.st)}${f.st=='Done'?' · '+f.n+' rows':''}${f.err?' · '+esc(f.err):''}</span>`).join('')}</div>`:''}
+ ${IMP.rows.length?`<div class="card" style="margin-top:14px"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><div><h3>Check what Claude read</h3><p style="margin:0;color:var(--mu);font-size:13px">Fix any cell, untick rows you don’t want, then add them. New provinces, LLGs, clans, families and farmers are created automatically.</p></div><div><button class="btn sec" onclick="clearImp()">Clear all</button> <button class="btn" onclick="commitImp()">Add ${sel} record${sel==1?'':'s'} to system</button></div></div><div class="scroll" style="margin-top:10px"><table class="tbl imp"><tr><th></th>${hd.map(h=>'<th>'+h+'</th>').join('')}<th>Match</th></tr>${IMP.rows.map((r,i)=>`<tr><td><input type="checkbox" ${r.inc?'checked':''} onchange="ed(${i},'inc',this.checked)" aria-label="Include row"></td>${cols.map(k=>cell(i,k,r)).join('')}<td><span class="chip">${known(r)?'Existing farmer':'New'}</span><br><small>${esc(r.src)}</small></td></tr>`).join('')}</table></div></div>`:(IMP.files.length&&!IMP.busy?'<div class="card empty" style="margin-top:14px">No records were found in these files.</div>':'')}
+ <p style="color:var(--mu);font-size:12.5px;margin-top:12px">Claude reads your files on your own Claude account, so the first upload asks for permission. Handwriting and phone photos work best when the page is flat, well lit and in focus.</p>`}
+/* ---------- super admin tools ---------- */
+function renameNode(id){const d=path.length,x=(d?nodeAt(path)[CK[d-1]]:D.provinces).find(n=>n.id==id);window._nid=id;modal(`<h3>Edit ${LV[d].toLowerCase()}</h3><label>Name</label><input id="fn" value="${esc(x.name)}">${d==4?`<label>Phone</label><input id="fp" value="${esc(x.phone||'')}">`:''}<div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveRename()">Save changes</button></div>`)}
+function saveRename(){const d=path.length,x=(d?nodeAt(path)[CK[d-1]]:D.provinces).find(n=>n.id==window._nid),n=val('fn');if(!n)return toast('Enter a name first.');act(`renamed ${LV[d]} “${x.name}” to “${n}”`);x.name=n;if(d==4)x.phone=val('fp');closeM();R()}
+function userForm(id){const u=D.users.find(x=>x.id==id)||{name:'',role:'Field Officer',scope:'National',email:'',phone:''};window._uid=id||null;modal(`<h3>${id?'Edit':'Add'} user</h3><label>Full name</label><input id="un" value="${esc(u.name)}"><label>Email (used to sign in)</label><input id="ue" type="email" value="${esc(u.email)}"><label>WhatsApp number with country code, e.g. 6757…</label><input id="up" value="${esc(u.phone)}"><label>Role</label><select id="ur">${Object.keys(ROLES).map(r=>`<option ${r==u.role?'selected':''}>${r}</option>`).join('')}</select><label>Area (province or LLG)</label><input id="us" value="${esc(u.scope)}"><div style="margin-top:14px;display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn" onclick="saveUser()">${id?'Save changes':'Add user'}</button></div>`)}
+function saveUser(){const n=val('un'),e=val('ue').toLowerCase();if(!n||!/^\S+@\S+\.\S+$/.test(e))return toast('Enter a name and a valid email.');if(D.users.some(x=>x.email.toLowerCase()==e&&x.id!=window._uid))return toast('Another user already has that email.');
+ const o={name:n,email:e,phone:val('up').replace(/\D/g,''),role:val('ur'),scope:val('us')||'National'};if(window._uid){Object.assign(D.users.find(x=>x.id==window._uid),o);act(`edited user ${n}`)}else{D.users.push({id:uid('u'),on:1,...o});act(`added user ${n}`)}closeM();R()}
+function delUser(id){const u=D.users.find(x=>x.id==id);if(id==SID)return toast('You can’t delete your own account.');modal(`<h3>Delete ${esc(u.name)}?</h3><p>They will no longer be able to sign in.</p><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Keep user</button><button class="btn dg" onclick="doDelUser('${id}')">Delete user</button></div>`)}
+function doDelUser(id){const u=D.users.find(x=>x.id==id);D.users=D.users.filter(x=>x.id!=id);act(`deleted user ${u.name}`);closeM();R()}
+function clearLog(){D.log=[];save();R();toast('Activity log cleared')}
+function resetAll(){modal(`<h3>Reset farm data?</h3><p>Every province, farmer, record and photo is replaced with sample data. Users stay as they are.</p><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" onclick="closeM()">Cancel</button><button class="btn dg" onclick="doReset()">Reset data</button></div>`)}
+function doReset(){const us=D.users;D=seed();D.users=us;path=[];act('reset farm data to sample');closeM();R()}
+(function(){const c=document.getElementById('bgc');if(!c)return;const x=c.getContext('2d');let w=0,h=0,t=0,raf=0;
+ const rs=()=>{const d=Math.min(window.devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)};
+ function draw(){x.clearRect(0,0,w,h);const n=36;for(let i=0;i<n;i++){const k=i/n,g=x.createLinearGradient(0,0,w,0),a=.2+.5*Math.pow((Math.sin(k*6+t*.5)+1)/2,2),b=.5+.5*Math.sin(t*.35+k*3);
+  g.addColorStop(0,`rgba(20,200,196,${a*.35})`);g.addColorStop(.5,`rgba(45,225,215,${a*(.4+.6*b)})`);g.addColorStop(1,`rgba(20,200,196,${a*.35})`);x.strokeStyle=g;x.lineWidth=1.1;x.beginPath();
+  for(let px=0;px<=w+12;px+=12){const u=px/w,y=h*(.04+1.0*k)+Math.sin(u*Math.PI*2.1+t*.55+k*2.6)*h*.11+Math.sin(u*Math.PI*4.3-t*.4+k*1.3)*h*.035;px?x.lineTo(px,y):x.moveTo(px,y)}x.stroke()}}
+ function loop(){t+=.016;draw();raf=requestAnimationFrame(loop)}
+ rs();addEventListener('resize',()=>{rs();draw()});
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)draw();else{loop();document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden)loop()})}})();
+D={provinces:[],users:[],log:[]};boot();
+</script></body></html>
