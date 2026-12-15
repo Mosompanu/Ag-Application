@@ -1,2 +1,2 @@
-# Ag-Application
+# ag-application
 Agriculture App
